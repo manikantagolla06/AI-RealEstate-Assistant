@@ -100,4 +100,8 @@ NEXT_PUBLIC_API_URL=http://127.0.0.1:8000
 
 ---
 
+<<<<<<< HEAD
 Developed by **Manikanta Kiran**
+=======
+Developed by **Manikanta Kiran**
+>>>>>>> d3ecd89fb246adba57964429a5b3d210d2b3531e
